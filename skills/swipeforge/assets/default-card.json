@@ -1,0 +1,11 @@
+{"name": "doodle sketch: cream paper, black wobbly frame, pink accents",
+ "format": "4:5 1080x1350",
+ "colors": ["#FCF8EC", "#111111", "#E4607E", "#F8A0B8", "#FCC6CC", "#FCFCFC", "#F2EAE0"],
+ "slide_types": ["heading with a pink brush underline + doodle picture",
+                 "list or steps with pink number pills / check circles",
+                 "template block (prompt or checklist) in a white rounded frame"],
+ "fonts": {"head": "Nunito 900, sentence case", "body": "Nunito 500/700"},
+ "corners": "rounded; a thick black wobbly frame around each slide (SVG feTurbulence filter)",
+ "decor": "pink spark strokes '///', small stars, brush underline under the heading",
+ "illustration_style": "black line doodle with pink fills, no realistic people",
+ "note": "colors taken with a pipette from the original lossless image (887x1773); assets/default-style.jpg is a preview"}
