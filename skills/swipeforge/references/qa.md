@@ -1,6 +1,6 @@
 # Step 5. QA (in order, cheap first)
 
-Working files live outside the output folder: `plan.md` (type, payload, hooks, quotes), `card.json`, `source.txt` (the user's text as is; in the "topic" branch, your plan with facts).
+Working files live in `_work/`, outside the output folder: `plan.md` (type, payload, hooks, quotes), `card.json`, `source.txt` (the user's text as is; in the "topic" branch, your plan with facts).
 
 ## 1. Text: `check_text.py`
 `python3 scripts/check_text.py <folder> --source source.txt --plan plan.md`
@@ -20,6 +20,7 @@ Questions:
 - Saved it and never opened the article — can I apply it? Is the payload from `plan.md` on the slides, not a retelling?
 - Is the text clear to someone who never saw the source (see "Text" in `text.md`)?
 - Are pictures in one style and do they show the slide's meaning? No people, text or artifacts in generated images?
-- Does it feel like the reference (colors, texture, slide types)?
+- Does it feel like the reference (colors, texture, slide types)? Put the reference and a slide side by side and compare the background up close: does each slide have the texture, pattern or decoration that the matching slide of the reference has (they may differ from slide to slide, as in the reference), and are plates and frames tilted as in the reference? A plain background where the reference has anything on it is a miss: fix it or name it in the reply.
+- Does any slide hold text only, with no visual anchor?
 - Does a word highlight cover letters of the neighboring line?
 Name anything you did not fix in the reply.

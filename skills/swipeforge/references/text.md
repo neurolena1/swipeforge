@@ -46,6 +46,7 @@ Quotes:
 - The hook or slide 2 promises what comes at the end (result, bonus from the text), and the last slide delivers it.
 - A "who I am and why trust me" line only if it is in the user's text (desirable for cases and personal experience).
 - After 1–2 dense slides (prompt, list) put a light one (a big phrase, number, picture) if the payload allows.
+- No slide is text only: each has at least one visual anchor from the reference's slide types (a big number or word on a plate, a handwritten note, a frame with a picture, a sticker). Use the free space for that anchor or a larger font, not for empty bands.
 
 ## 2.3 Text (few rules, but strict)
 - **Facts and numbers only from the text.** Keep hedges ("sometimes", "about", "up to", "or even"). Wording may be simplified. Do not fact-check the user's text. You write only the hook (from their words) and the CTA.

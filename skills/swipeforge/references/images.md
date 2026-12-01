@@ -18,6 +18,6 @@
 - **One object per slide**, large, centered, recognizable at first glance: a planet with an orbit, a map with a pin, a toy car, a brush and canvas. No "windows with bars" instead of meaning.
 - **Simple shapes, one style for the whole carousel:** one stroke width, card colors only, 2–3 fills per object, no tiny details.
 - **8% margin inside the frame:** no part touches the edge or gets cut (`accept.py` checks clipping).
-- **No skew:** avoid rotate/skew and fake 3D unless you can verify the result; straight simple shapes look neater.
+- **No skew:** avoid skew and fake 3D unless you can verify the result; straight simple shapes look neater. A small rotation (up to the card's `tilt`) of a whole frame or plate is allowed when the reference does it.
 - If a slide has no good simple object, skip the picture: make it a text slide of a type from the reference (big number, list, quote block). An empty diagram is worse than no picture.
 - Look at every picture up close before handing over (see `qa.md`).
